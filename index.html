@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Janneh | Student Developer</title>
+  <meta name="description" content="Portfolio of Ahmed Janneh, a Student Developer studying Software Engineering with Multimedia (BSc) at Limkokwing University of Creative Technology, Sierra Leone. Exploring thoughtful software, clean databases, and human-centered design." />
+
+  <!-- Open Graph / Social Sharing Tags -->
+  <meta property="og:title" content="Ahmed Janneh | Student Developer" />
+  <meta property="og:description" content="Warm, curious, and calm Student Developer in Sierra Leone. Explore my projects, skills, and story." />
+  <meta property="og:type" content="website" />
+  <!-- Swap this image path once you upload a preview photo -->
+  <meta property="og:image" content="images/hero-photo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ahmed Janneh | Student Developer" />
+  <meta name="twitter:description" content="Student Developer at Limkokwing University, Sierra Leone. Projects in Python, JavaScript, Flutter, SQL, and multimedia design." />
+  <meta name="twitter:image" content="images/hero-photo.jpg" />
+
+  <!-- Theme colour for mobile browsers -->
+  <meta name="theme-color" content="#2563EB" />
+
+  <!-- Clean, warm editorial fonts (with system fallbacks for offline use) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Ahmed Janneh Home">
+        <span class="brand-mark" aria-hidden="true">AJ</span>
+        <span class="brand-name">Ahmed Janneh</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Switch between light and dark mode"
+        >
+          <span class="theme-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+    <!-- Subtle reading progress bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="section hero" id="home">
+      <div class="hero-accent hero-accent-one" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="hero-accent hero-accent-two" data-parallax="-0.08" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to learning, collaborating &amp; building</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="word-reveal" style="--delay: 0.05s">Hi,</span>
+            <span class="word-reveal" style="--delay: 0.14s">I'm</span>
+            <span class="word-reveal accent-serif" style="--delay: 0.24s">Ahmed</span>
+            <span class="word-reveal accent-serif" style="--delay: 0.34s">Janneh.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal" style="--delay: 0.42s">
+            <span class="role-label">Student Developer</span>
+            <span class="role-divider" aria-hidden="true">·</span>
+            <span class="typed-wrapper">
+              <span id="typed-text">curious about how things work</span><span class="typed-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero-intro reveal" style="--delay: 0.5s">
+            I study Software Engineering with Multimedia at Limkokwing University in Sierra Leone. I enjoy turning real-world ideas into calm, useful software, from thoughtful databases to clean web interfaces.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 0.58s">
+            <a href="#projects" class="btn btn-primary">
+              <span>See my projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact me</a>
+          </div>
+
+          <div class="hero-meta reveal" style="--delay: 0.66s">
+            <span>Based in Sierra Leone</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>BSc Software Engineering with Multimedia · Semester 3</span>
+          </div>
+        </div>
+
+        <!-- HERO PHOTO SLOT: Place your photo inside images/hero-photo.jpg -->
+        <div class="hero-media reveal" style="--delay: 0.3s">
+          <div class="photo-frame hero-photo-frame" data-parallax="-0.05">
+            <img
+              src="images/hero-photo.jpg"
+              alt="Portrait of Ahmed Janneh, Student Developer from Sierra Leone"
+              class="portrait-img"
+              loading="eager"
+              decoding="async"
+              data-photo-slot="hero"
+            />
+            <div class="photo-placeholder" aria-hidden="true">
+              <div class="placeholder-monogram">AJ</div>
+              <p class="placeholder-title">Hero Photo Slot</p>
+              <p class="placeholder-hint">Save your picture as<br /><code>images/hero-photo.jpg</code></p>
+            </div>
+            <div class="floating-note" aria-hidden="true">
+              <span class="note-dot"></span>
+              <span>Always exploring</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <!-- ABOUT PHOTO SLOT: Place your second photo inside images/about-photo.jpg -->
+        <div class="about-media reveal">
+          <div class="photo-frame about-photo-frame">
+            <img
+              src="images/about-photo.jpg"
+              alt="Ahmed Janneh working on software and design projects"
+              class="portrait-img"
+              loading="lazy"
+              decoding="async"
+              data-photo-slot="about"
+            />
+            <div class="photo-placeholder" aria-hidden="true">
+              <div class="placeholder-icon">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <circle cx="8.5" cy="10.5" r="1.5"></circle>
+                  <path d="m21 15-4.5-4.5L7 19"></path>
+                </svg>
+              </div>
+              <p class="placeholder-title">About Photo Slot</p>
+              <p class="placeholder-hint">Save your picture as<br /><code>images/about-photo.jpg</code></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-eyebrow reveal">About me</p>
+          <h2 class="section-title reveal">Calm curiosity meets practical building.</h2>
+
+          <p class="about-text reveal">
+            I'm <strong>Ahmed Janneh</strong>, a semester 3 student pursuing a <strong>BSc in Software Engineering with Multimedia</strong> at <strong>Limkokwing University of Creative Technology, Sierra Leone</strong>. Before starting my degree, I earned a <strong>Certificate in Information Technology</strong>, which gave me a solid foundation to build on.
+          </p>
+
+          <p class="about-text reveal">
+            Technology genuinely intrigues me, not just how code runs, but how thoughtful systems can make everyday life clearer and fairer for people. Whether I'm structuring a database, designing a clean screen, or organizing a team idea into a working plan, I try to bring patience, clear communication, and steady curiosity.
+          </p>
+
+          <div class="study-highlights reveal">
+            <div class="highlight-card">
+              <span class="highlight-label">Current Degree</span>
+              <span class="highlight-value">BSc Software Engineering with Multimedia</span>
+              <span class="highlight-sub">Limkokwing University, Sierra Leone · Semester 3</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-label">Previous Qualification</span>
+              <span class="highlight-value">Certificate in Information Technology</span>
+              <span class="highlight-sub">Core computing &amp; IT fundamentals</span>
+            </div>
+          </div>
+
+          <div class="studied-areas reveal">
+            <p class="studied-heading">Core areas I've studied</p>
+            <ul class="pill-list" aria-label="Core areas studied">
+              <li>Database Systems</li>
+              <li>Networking &amp; Security</li>
+              <li>Software Engineering</li>
+              <li>Python Programming</li>
+              <li>Web Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Skills &amp; strengths</p>
+          <h2 class="section-title">Tools I work with, and how I show up.</h2>
+          <p class="section-lead">
+            A clear snapshot of my technical toolkit and personal strengths, grouped simply, without made-up percentages.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card reveal" style="--delay: 0.05s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Programming</h3>
+                <p class="skill-note">Writing clear, maintainable logic</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>Python</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>JavaScript</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Dart</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Flutter</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+
+          <!-- Databases -->
+          <article class="skill-card reveal" style="--delay: 0.12s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Databases</h3>
+                <p class="skill-note">Structuring reliable, organised data</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>SQL</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>MySQL</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Supabase</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+
+          <!-- Design & Multimedia -->
+          <article class="skill-card reveal" style="--delay: 0.19s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Design &amp; Multimedia</h3>
+                <p class="skill-note">Visual storytelling &amp; clean interfaces</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>Adobe Photoshop</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Adobe Premiere Pro</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Figma</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+
+          <!-- Management -->
+          <article class="skill-card reveal" style="--delay: 0.26s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M7 9h10"></path>
+                  <path d="M7 13h6"></path>
+                  <path d="M7 17h4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Management</h3>
+                <p class="skill-note">Turning big visions into clear plans</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>Technical Project Management</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+
+          <!-- AI & Responsible Productivity -->
+          <article class="skill-card reveal" style="--delay: 0.33s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="M4.93 4.93l2.83 2.83"></path>
+                  <path d="M16.24 16.24l2.83 2.83"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="M4.93 19.07l2.83-2.83"></path>
+                  <path d="M16.24 7.76l2.83-2.83"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">AI &amp; Smart Productivity</h3>
+                <p class="skill-note">Using Artificial Intelligence responsibly and safely for faster, efficient, and productive work</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>AI Prompting</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Responsible AI Use</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Safe AI Workflows</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+
+          <!-- Microsoft Packages -->
+          <article class="skill-card reveal" style="--delay: 0.4s">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="8" height="8" rx="1.5"></rect>
+                  <rect x="13" y="3" width="8" height="8" rx="1.5"></rect>
+                  <rect x="3" y="13" width="8" height="8" rx="1.5"></rect>
+                  <rect x="13" y="13" width="8" height="8" rx="1.5"></rect>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Microsoft Packages</h3>
+                <p class="skill-note">Documents, data, presentations, and team collaboration</p>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li><span class="tag-pulse" aria-hidden="true"></span>Word</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Excel</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>PowerPoint</li>
+              <li><span class="tag-pulse" aria-hidden="true"></span>Teams</li>
+            </ul>
+            <div class="signal-bar" aria-hidden="true">
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+              <span class="signal-segment"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Personal Strengths Band -->
+        <div class="strengths-strip reveal" style="--delay: 0.15s">
+          <div class="strengths-label">
+            <span class="strengths-eyebrow">Personal strengths</span>
+            <p class="strengths-sub">What teammates can count on</p>
+          </div>
+          <ul class="strengths-list">
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Curiosity</li>
+            <li>Innovation</li>
+            <li>Exploring new technology</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Selected projects</p>
+          <h2 class="section-title">Ideas taking shape, honestly shared.</h2>
+          <p class="section-lead">
+            Every project here is presented accurately for where it stands today, whether it's being mapped out in planning, prototyped interactively, or live on the web.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Justice Link -->
+          <article class="project-card reveal" style="--delay: 0.05s">
+            <div class="project-top">
+              <span class="project-index" aria-hidden="true">01</span>
+              <span class="project-status status-planning">Technical Project Management Phase</span>
+            </div>
+
+            <h3 class="project-title">Justice Link</h3>
+            <p class="project-desc">
+              A digital platform concept designed to bridge policing, the court system, and correctional services in Sierra Leone. It replaces paper records with secure, connected digital profiles while giving citizens streamlined access to their own records and essential services. Currently in the technical project management phase.
+            </p>
+
+            <div class="project-links">
+              <!-- Justice Link repository intentionally left empty (confidential project) -->
+              <span class="project-link link-disabled" aria-disabled="true" title="Confidential project: repository link not shared publicly">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>Confidential Repo</span>
+              </span>
+              <span class="project-link link-disabled" aria-disabled="true" title="Currently in technical project management phase">
+                <span>Demo · In Planning</span>
+              </span>
+            </div>
+          </article>
+
+          <!-- Project 2: MCH Connect -->
+          <article class="project-card reveal" style="--delay: 0.14s">
+            <div class="project-top">
+              <span class="project-index" aria-hidden="true">02</span>
+              <span class="project-status status-prototype">App Prototype</span>
+            </div>
+
+            <h3 class="project-title">MCH Connect</h3>
+            <p class="project-desc">
+              A digital health platform concept built for community health workers as part of my university capstone project. Explores smoother workflows, clear patient follow-ups, and accessible interfaces.
+            </p>
+
+            <ul class="project-points">
+              <li>Interactive prototype crafted with HTML, CSS, and JavaScript, with interface layers also designed in Figma.</li>
+              <li>Backed by a 19-page capstone presentation with custom diagrams and UML charts.</li>
+              <li>Documented clearly with a dedicated GitHub README.</li>
+            </ul>
+
+            <div class="project-tech" aria-label="Technologies used">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Figma</span>
+              <span>UML Diagrams</span>
+            </div>
+
+            <div class="project-links">
+              <!-- MCH Connect GitHub repository -->
+              <a href="https://github.com/Janneh-creator/fPROG103-BSEM1205-Group-6-Software-Engineering-" target="_blank" rel="noopener noreferrer" class="project-link link-github">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.4-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+
+            </div>
+          </article>
+
+          <!-- Project 3: Attendance Tracking System -->
+          <article class="project-card reveal" style="--delay: 0.23s">
+            <div class="project-top">
+              <span class="project-index" aria-hidden="true">03</span>
+              <span class="project-status status-live">Live on Vercel</span>
+            </div>
+
+            <h3 class="project-title">Attendance Tracking System</h3>
+            <p class="project-desc">
+              A web-based attendance tracker built for my Limkokwing BSEM 1103 class (BSc Software Engineering with Multimedia, 30 students), based directly on the class timetable and official attendance list.
+            </p>
+
+            <ul class="project-points">
+              <li>Tracks attendance cleanly for 30 students against the class timetable.</li>
+              <li>Locks records immediately once attendance is submitted.</li>
+              <li>Any post-submission edit requires a secret PIN sent to the authorised person's email.</li>
+            </ul>
+
+            <div class="project-tech" aria-label="Technologies used">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Vercel</span>
+            </div>
+
+            <div class="project-links">
+              <!-- Attendance Tracking System GitHub repository -->
+              <a href="https://github.com/Janneh-creator/Sem3-BSEM1103-attendance-tracking-system-" target="_blank" rel="noopener noreferrer" class="project-link link-github">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.4-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow reveal">Get in touch</p>
+          <h2 class="section-title reveal">Let's talk technology, ideas, or collaboration.</h2>
+          <p class="contact-lead reveal">
+            Whether you have a project idea, want to collaborate on something new, or just want to say hello, I'm always happy to connect.
+          </p>
+
+          <!-- CONTACT DETAILS: Update any link directly here if needed -->
+          <ul class="contact-list reveal">
+            <li>
+              <a href="tel:+23273549031" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.29 1.7.5 2.6.62A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">Phone (Tap to call)</span>
+                  <span class="contact-value">+232 73 549 031</span>
+                </span>
+              </a>
+            </li>
+
+            <li class="contact-email-row">
+              <a href="mailto:ahmedjanneh001@gmail.com" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">Email (Tap to write)</span>
+                  <span class="contact-value">ahmedjanneh001@gmail.com</span>
+                </span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-email-btn"
+                data-email="ahmedjanneh001@gmail.com"
+                aria-label="Copy email address"
+              >
+                Copy
+              </button>
+            </li>
+
+            <li>
+              <a href="https://github.com/Janneh-creator" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.4-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">@Janneh-creator</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="social-row reveal">
+            <a href="https://www.linkedin.com/in/ahmed-janneh-483744424?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="social-pill">
+              LinkedIn
+            </a>
+            <a href="https://www.instagram.com/mystical_jae_?avpt=MXgzbjNvNmhkNnQ5cw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill">
+              Instagram
+            </a>
+            <a href="https://github.com/Janneh-creator" target="_blank" rel="noopener noreferrer" class="social-pill">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Simple, zero-backend "Say hello" contact form -->
+        <div class="contact-form-card reveal" style="--delay: 0.12s">
+          <h3 class="form-title">Say hello</h3>
+          <p class="form-sub">Send a quick message. Submitting prepares your email app with everything filled in.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Your name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g. Aminata Kamara" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Your email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Ahmed, I saw your portfolio and wanted to connect about..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">AJ</span>
+        <div>
+          <p class="footer-name">Ahmed Janneh</p>
+          <p class="footer-tagline">Student Developer · Limkokwing University, Sierra Leone</p>
+        </div>
+      </div>
+
+      <div class="footer-links" aria-label="Footer contact links">
+        <a href="tel:+23273549031">Phone</a>
+        <a href="mailto:ahmedjanneh001@gmail.com">Email</a>
+        <a href="https://github.com/Janneh-creator" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ahmed-janneh-483744424?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/mystical_jae_?avpt=MXgzbjNvNmhkNnQ5cw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Ahmed Janneh. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Calm Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
